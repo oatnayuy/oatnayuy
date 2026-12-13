@@ -19,7 +19,7 @@
 <!-- Contribution Graph -->
 <p align="center">
     <img width="800"
-         src="https://github-readme-activity-graph.vercel.app/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
+         src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
 <!-- Tech Stack -->
