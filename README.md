@@ -11,15 +11,15 @@
 <!-- Contribution -->
 <!-- 
 <p align="center">
-    <img align="center" width="400" src="https://github-readme-stats.vercel.app/api?username=Yu-Yantao&theme=transparent&show_icons=true&hide_border=true&show=reviews&hide_title=true&hide=contribs" />
-    <img align="center" width="400" src="https://streak-stats.demolab.com?user=Yu-Yantao&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
+    <img align="center" width="400" src="https://github-readme-stats.vercel.app/api?username=oatnayuy&theme=transparent&show_icons=true&hide_border=true&show=reviews&hide_title=true&hide=contribs" />
+    <img align="center" width="400" src="https://streak-stats.demolab.com?user=oatnayuy&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
 </p>
  -->
  
 <!-- Contribution Graph -->
 <p align="center">
     <img width="800"
-         src="https://github-readme-activity-graph.vercel.app/graph?username=Yu-Yantao&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
+         src="https://github-readme-activity-graph.vercel.app/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
 <!-- Tech Stack -->
