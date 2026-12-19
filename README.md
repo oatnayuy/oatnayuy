@@ -22,45 +22,67 @@
          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
-## Personal Blog
-
-<https://yuyantao.com/>
+<h3 align="center">Personal Blog &nbsp; · &nbsp; <a href="https://yuyantao.com/">yuyantao.com&nbsp;↗</a></h3>
 
 ## Projects
 
-- [**LUCA**](https://github.com/oatnayuy/LUCA) — A TypeScript runtime for conversational agents with isolated sessions, long-term memory, and resumable streams.
-- [**Ollama Gateway**](https://github.com/oatnayuy/ollama-gateway) — A Go service that schedules inference requests across Ollama workers by model, priority, and GPU ownership.
+<p>
+  <img align="left" src="./assets/luca.svg" width="44" height="44" alt="" />
+  <strong><a href="https://github.com/oatnayuy/LUCA">LUCA</a></strong> &nbsp; <code>TypeScript</code><br />
+  A runtime for conversational agents with isolated sessions, long-term memory, and resumable streams.
+</p>
+
+<p>
+  <img align="left" src="./assets/gateway.svg" width="44" height="44" alt="" />
+  <strong><a href="https://github.com/oatnayuy/ollama-gateway">Ollama Gateway</a></strong> &nbsp; <code>Go</code><br />
+  A service that schedules inference requests across Ollama workers by model, priority, and GPU ownership.
+</p>
 
 ## Open Source Contributions
 
-### [Hindsight](https://github.com/hindsightai/hindsight)
+<details open>
+<summary><strong>Hindsight</strong> &nbsp; <code>3 issues</code></summary>
 
-| Reference | Contribution |
-| --- | --- |
-| [Issue #7477](https://github.com/hindsightai/hindsight/issues/7477) | Reproduced a case where incremental refresh skipped a memory when two PostgreSQL transactions committed out of order. The maintainers [merged a fix](https://github.com/hindsightai/hindsight/pull/7566). |
-| [Issue #7474](https://github.com/hindsightai/hindsight/issues/7474) | Traced incorrect topic grouping to Chinese speaker labels and shared a patch with regression tests. |
-| [Issue #7478](https://github.com/hindsightai/hindsight/issues/7478) | Showed how one unrelated observation moved 118 existing memories between files and proposed grouping them by event or goal. |
+<br />
 
-### [Honcho](https://github.com/plastic-labs/honcho)
+| Reference | [hindsightai/&#8203;hindsight&nbsp;↗](https://github.com/hindsightai/hindsight) |
+| :--- | :--- |
+| [Issue&nbsp;#7477](https://github.com/hindsightai/hindsight/issues/7477) | Reproduced a case where **incremental refresh** skipped a memory when two PostgreSQL transactions committed out of order. The maintainers [merged a fix](https://github.com/hindsightai/hindsight/pull/7566). |
+| [Issue&nbsp;#7474](https://github.com/hindsightai/hindsight/issues/7474) | Traced incorrect topic grouping to **Chinese speaker labels** and shared a patch with regression tests. |
+| [Issue&nbsp;#7478](https://github.com/hindsightai/hindsight/issues/7478) | Showed how one unrelated observation moved 118 existing memories between files and proposed grouping them by **event or goal**. |
 
-| Reference | Contribution |
-| --- | --- |
-| [Issue #1599](https://github.com/plastic-labs/honcho/issues/1599#issuecomment-7694522276) | Reproduced unstable results when timestamps tied at the query limit. Shared a [patch and regression test](https://github.com/oatnayuy/honcho/commit/428d1fdcb176b53084d51f8406a73a765ffc8548) that cover both queries and use the record ID to break ties. |
+</details>
 
-### [Freefall](https://github.com/walidboulanouar/freefall)
+<details>
+<summary><strong>Honcho</strong> &nbsp; <code>1 patch</code></summary>
 
-| Reference | Contribution |
-| --- | --- |
-| [PR #1606](https://github.com/walidboulanouar/freefall/pull/1606) | Reproduced missing screen crops on retry while [reviewing PR #1077](https://github.com/walidboulanouar/freefall/pull/1077#pullrequestreview-6370629115). Proposed reusing crops only for the same frame. |
-| [PR #998](https://github.com/walidboulanouar/freefall/pull/998) | Added a cancellation callback for transcription requests left running after a stop or disconnect. |
-| [PR #1032](https://github.com/walidboulanouar/freefall/pull/1032) | Scoped the macOS task display to the active session so stale tasks stay hidden after reconnection. |
-| [PR #1034](https://github.com/walidboulanouar/freefall/pull/1034) | Added support for repeated Chinese and Japanese stop commands in transcripts without spaces. |
-| [PR #1616](https://github.com/walidboulanouar/freefall/pull/1616) | Added 26 test cases to distinguish Chinese voice commands from everyday speech in both simplified and traditional scripts. |
-| [PR #1614](https://github.com/walidboulanouar/freefall/pull/1614) | Added a retry path for the macOS onboarding demo after an interrupted connection attempt. |
-| [PR #1615](https://github.com/walidboulanouar/freefall/pull/1615) | Updated the macOS memory list to reflect new entries and deletions while Settings stays open. |
-| [PR #1630](https://github.com/walidboulanouar/freefall/pull/1630) | [Reproduced missing MCP tasks](https://github.com/walidboulanouar/freefall/issues/163#issuecomment-7793827588) over stdio and HTTP and documented how to connect clients to a custom port. |
-| [Issue #2333](https://github.com/walidboulanouar/freefall/issues/2333) | Showed how changing audio chunk boundaries made the voice detector count a 60 ms tone as 90 ms of speech. |
-| [PR #2348 comment](https://github.com/walidboulanouar/freefall/pull/2348#issuecomment-7863041574) | Traced premature cutoffs in quiet speech to a peak level left over from the previous recording. |
-| [Review #1589](https://github.com/walidboulanouar/freefall/pull/1589#pullrequestreview-6383693415) | Found that a change in audio chunk size could drop quiet speech and [retested the fix](https://github.com/walidboulanouar/freefall/pull/1589#issuecomment-7861853847) with 30 ms and 40 ms chunks. |
-| [Review #775](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4945297618) | Suggested synthetic frames for a cancellation test and [verified that all 15 tests ran without screen capture](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4986466829). |
-| [Review #978](https://github.com/walidboulanouar/freefall/pull/978#pullrequestreview-6384755235) | Checked 38 examples across three README translations and flagged hardware and microphone limitations. |
+<br />
+
+| Reference | [plastic-labs/&#8203;honcho&nbsp;↗](https://github.com/plastic-labs/honcho) |
+| :--- | :--- |
+| [Issue&nbsp;#1599](https://github.com/plastic-labs/honcho/issues/1599#issuecomment-7694522276) | Reproduced unstable results when **timestamps tied** at the query limit. Shared a [patch and regression test](https://github.com/oatnayuy/honcho/commit/428d1fdcb176b53084d51f8406a73a765ffc8548) that cover both queries and use the record ID to break ties. |
+
+</details>
+
+<details>
+<summary><strong>Freefall</strong> &nbsp; <code>13 contributions</code></summary>
+
+<br />
+
+| Reference | [walidboulanouar/&#8203;freefall&nbsp;↗](https://github.com/walidboulanouar/freefall) |
+| :--- | :--- |
+| [PR&nbsp;#1606](https://github.com/walidboulanouar/freefall/pull/1606) | Reproduced **missing screen crops** on retry while [reviewing PR #1077](https://github.com/walidboulanouar/freefall/pull/1077#pullrequestreview-6370629115). Proposed reusing crops only for the same frame. |
+| [PR&nbsp;#998](https://github.com/walidboulanouar/freefall/pull/998) | Added a cancellation callback for **transcription requests** left running after a stop or disconnect. |
+| [PR&nbsp;#1032](https://github.com/walidboulanouar/freefall/pull/1032) | Scoped the macOS task display to the **active session** so stale tasks stay hidden after reconnection. |
+| [PR&nbsp;#1034](https://github.com/walidboulanouar/freefall/pull/1034) | Added support for repeated Chinese and Japanese **stop commands** in transcripts without spaces. |
+| [PR&nbsp;#1616](https://github.com/walidboulanouar/freefall/pull/1616) | Added 26 test cases to distinguish **Chinese voice commands** from everyday speech in both simplified and traditional scripts. |
+| [PR&nbsp;#1614](https://github.com/walidboulanouar/freefall/pull/1614) | Added a **retry path** for the macOS onboarding demo after an interrupted connection attempt. |
+| [PR&nbsp;#1615](https://github.com/walidboulanouar/freefall/pull/1615) | Updated the macOS **memory list** to reflect new entries and deletions while Settings stays open. |
+| [PR&nbsp;#1630](https://github.com/walidboulanouar/freefall/pull/1630) | [Reproduced missing MCP tasks](https://github.com/walidboulanouar/freefall/issues/163#issuecomment-7793827588) over stdio and HTTP and documented how to connect clients to a **custom port**. |
+| [Issue&nbsp;#2333](https://github.com/walidboulanouar/freefall/issues/2333) | Showed how changing audio chunk boundaries made the voice detector count a **60 ms tone** as 90 ms of speech. |
+| [Comment on&nbsp;#2348](https://github.com/walidboulanouar/freefall/pull/2348#issuecomment-7863041574) | Traced **premature cutoffs** in quiet speech to a peak level left over from the previous recording. |
+| [Review&nbsp;#1589](https://github.com/walidboulanouar/freefall/pull/1589#pullrequestreview-6383693415) | Found that a change in audio chunk size could drop **quiet speech** and [retested the fix](https://github.com/walidboulanouar/freefall/pull/1589#issuecomment-7861853847) with 30 ms and 40 ms chunks. |
+| [Review&nbsp;#775](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4945297618) | Suggested **synthetic frames** for a cancellation test and [verified that all 15 tests ran without screen capture](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4986466829). |
+| [Review&nbsp;#978](https://github.com/walidboulanouar/freefall/pull/978#pullrequestreview-6384755235) | Checked **38 examples** across three README translations and flagged hardware and microphone limitations. |
+
+</details>
