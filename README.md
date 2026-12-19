@@ -22,21 +22,45 @@
          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
-## 开源协作
+## Personal Blog
 
-- **[Hindsight · 增量刷新漏读](https://github.com/hindsightai/hindsight/issues/7477)**　我用两个 PostgreSQL 事务复现了漏读。先写入的记忆后提交，刷新进度已经越过它的时间戳，下一轮也读不到它。上游随后合并了[修复和回归测试](https://github.com/hindsightai/hindsight/pull/7566)。
-- **[Freefall · 视觉 Agent 重试](https://github.com/walidboulanouar/freefall/pull/1606)**　模型刚要求放大屏幕局部，重试时却丢了放大图。我提交的 PR 让模型在重试同一帧时保留裁剪图和坐标，画面换帧后丢弃旧图。
-- **[Honcho · 记忆排序](https://github.com/plastic-labs/honcho/issues/1599#issuecomment-7694522276)**　从 101 条记忆中取最近 100 条，恰好有 3 条记录时间戳相同，只能保留其中 2 条。我在两处查询中用 `id` 确定先后顺序，并在个人分支上补了[回归测试](https://github.com/oatnayuy/honcho/commit/428d1fdcb176b53084d51f8406a73a765ffc8548)。
+<https://yuyantao.com/>
 
-## Agent 与推理服务
+## Projects
 
-- **[LUCA](https://github.com/oatnayuy/LUCA)**　怎样判断 Agent 真的查过记忆？我在[回归测试](https://github.com/oatnayuy/LUCA/blob/a62aca726dc0c383e27c8179b75a967766d19924/src/tests/eval-integrity.test.ts#L13-L45)里核对本轮工具调用、实际读取和返回结果，区分「查过但没找到」和「只引用了上轮答案」。
-- **[Agent Orchestration Lab](https://github.com/oatnayuy/agent-orchestration-lab)**　用同一批客服工单对比单 Agent 和多角色协作的成功率、耗时与 token 消耗。两组工单编号不一致时，[评测程序](https://github.com/oatnayuy/agent-orchestration-lab/blob/5d233db5ecb6a807072a948aaf598560fca3e58e/evals/runner.py#L116-L152)会拒绝生成报告。
-- **[Ollama Gateway](https://github.com/oatnayuy/ollama-gateway)**　多个团队共用 GPU 时，[调度器](https://github.com/oatnayuy/ollama-gateway/blob/24cf3a77e27b5a54c6b98a8799e198a343cc9f29/internal/policy/affinity_test.go#L69-L133)让专属节点优先处理本团队的请求，队列空了才接手其他团队的同模型任务。
+- [**LUCA**](https://github.com/oatnayuy/LUCA) — A TypeScript runtime for conversational agents with isolated sessions, long-term memory, and resumable streams.
+- [**Ollama Gateway**](https://github.com/oatnayuy/ollama-gateway) — A Go service that schedules inference requests across Ollama workers by model, priority, and GPU ownership.
 
-## 技术笔记
+## Open Source Contributions
 
-- [用户改了偏好，Agent 还会照旧回答吗？](https://yuyantao.com/blog/agent-context-memory/)
-- [GraphRAG 如何从一个人名追到原文证据？](https://yuyantao.com/blog/graphrag/) · [示例代码](https://github.com/oatnayuy/GraphRAG)
-- [为什么 Word 里看得见的标题编号，用 Python 读出来就消失了？](https://yuyantao.com/blog/docx-numbering-restore/) · [docx-reader](https://github.com/oatnayuy/docx-reader)
-- [MySQL 查询一个 21 位 ID，为什么会命中另一个只差 1 的值？](https://yuyantao.com/blog/mysql-varchar/)
+### [Hindsight](https://github.com/hindsightai/hindsight)
+
+| Reference | Contribution |
+| --- | --- |
+| [Issue #7477](https://github.com/hindsightai/hindsight/issues/7477) | Reproduced a case where incremental refresh skipped a memory when two PostgreSQL transactions committed out of order. The maintainers [merged a fix](https://github.com/hindsightai/hindsight/pull/7566). |
+| [Issue #7474](https://github.com/hindsightai/hindsight/issues/7474) | Traced incorrect topic grouping to Chinese speaker labels and shared a patch with regression tests. |
+| [Issue #7478](https://github.com/hindsightai/hindsight/issues/7478) | Showed how one unrelated observation moved 118 existing memories between files and proposed grouping them by event or goal. |
+
+### [Honcho](https://github.com/plastic-labs/honcho)
+
+| Reference | Contribution |
+| --- | --- |
+| [Issue #1599](https://github.com/plastic-labs/honcho/issues/1599#issuecomment-7694522276) | Reproduced unstable results when timestamps tied at the query limit. Shared a [patch and regression test](https://github.com/oatnayuy/honcho/commit/428d1fdcb176b53084d51f8406a73a765ffc8548) that cover both queries and use the record ID to break ties. |
+
+### [Freefall](https://github.com/walidboulanouar/freefall)
+
+| Reference | Contribution |
+| --- | --- |
+| [PR #1606](https://github.com/walidboulanouar/freefall/pull/1606) | Reproduced missing screen crops on retry while [reviewing PR #1077](https://github.com/walidboulanouar/freefall/pull/1077#pullrequestreview-6370629115). Proposed reusing crops only for the same frame. |
+| [PR #998](https://github.com/walidboulanouar/freefall/pull/998) | Added a cancellation callback for transcription requests left running after a stop or disconnect. |
+| [PR #1032](https://github.com/walidboulanouar/freefall/pull/1032) | Scoped the macOS task display to the active session so stale tasks stay hidden after reconnection. |
+| [PR #1034](https://github.com/walidboulanouar/freefall/pull/1034) | Added support for repeated Chinese and Japanese stop commands in transcripts without spaces. |
+| [PR #1616](https://github.com/walidboulanouar/freefall/pull/1616) | Added 26 test cases to distinguish Chinese voice commands from everyday speech in both simplified and traditional scripts. |
+| [PR #1614](https://github.com/walidboulanouar/freefall/pull/1614) | Added a retry path for the macOS onboarding demo after an interrupted connection attempt. |
+| [PR #1615](https://github.com/walidboulanouar/freefall/pull/1615) | Updated the macOS memory list to reflect new entries and deletions while Settings stays open. |
+| [PR #1630](https://github.com/walidboulanouar/freefall/pull/1630) | [Reproduced missing MCP tasks](https://github.com/walidboulanouar/freefall/issues/163#issuecomment-7793827588) over stdio and HTTP and documented how to connect clients to a custom port. |
+| [Issue #2333](https://github.com/walidboulanouar/freefall/issues/2333) | Showed how changing audio chunk boundaries made the voice detector count a 60 ms tone as 90 ms of speech. |
+| [PR #2348 comment](https://github.com/walidboulanouar/freefall/pull/2348#issuecomment-7863041574) | Traced premature cutoffs in quiet speech to a peak level left over from the previous recording. |
+| [Review #1589](https://github.com/walidboulanouar/freefall/pull/1589#pullrequestreview-6383693415) | Found that a change in audio chunk size could drop quiet speech and [retested the fix](https://github.com/walidboulanouar/freefall/pull/1589#issuecomment-7861853847) with 30 ms and 40 ms chunks. |
+| [Review #775](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4945297618) | Suggested synthetic frames for a cancellation test and [verified that all 15 tests ran without screen capture](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4986466829). |
+| [Review #978](https://github.com/walidboulanouar/freefall/pull/978#pullrequestreview-6384755235) | Checked 38 examples across three README translations and flagged hardware and microphone limitations. |
