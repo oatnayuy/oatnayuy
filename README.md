@@ -22,18 +22,16 @@
          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
-<h3 align="center">Personal Blog &nbsp; · &nbsp; <a href="https://yuyantao.com/">yuyantao.com&nbsp;↗</a></h3>
+<h3 align="center">Blog &nbsp; · &nbsp; <a href="https://yuyantao.com/">yuyantao.com</a></h3>
 
 ## Projects
 
 <p>
-  <img align="left" src="./assets/luca.svg" width="44" height="44" alt="" />
   <strong><a href="https://github.com/oatnayuy/LUCA">LUCA</a></strong> &nbsp; <code>TypeScript</code><br />
   A runtime for conversational agents with isolated sessions, long-term memory, and resumable streams.
 </p>
 
 <p>
-  <img align="left" src="./assets/gateway.svg" width="44" height="44" alt="" />
   <strong><a href="https://github.com/oatnayuy/ollama-gateway">Ollama Gateway</a></strong> &nbsp; <code>Go</code><br />
   A service that schedules inference requests across Ollama workers by model, priority, and GPU ownership.
 </p>
