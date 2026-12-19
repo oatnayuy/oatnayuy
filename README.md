@@ -38,6 +38,8 @@
 
 ## Open Source Contributions
 
+<!-- contributions:start -->
+
 <details open>
 <summary><strong>Hindsight</strong> &nbsp; <code>3 issues</code></summary>
 
@@ -84,3 +86,5 @@
 | [Review&nbsp;#978](https://github.com/walidboulanouar/freefall/pull/978#pullrequestreview-6384755235) | Checked **38 examples** across three README translations and flagged hardware and microphone limitations. |
 
 </details>
+
+<!-- contributions:end -->
