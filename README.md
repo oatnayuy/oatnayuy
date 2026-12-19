@@ -22,7 +22,7 @@
          src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=oatnayuy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 </p>
 
-<h3 align="center">Blog &nbsp; · &nbsp; <a href="https://yuyantao.com/">yuyantao.com</a></h3>
+<h3 align="center"><a href="https://yuyantao.com/">yuyantao.com</a></h3>
 
 ## Projects
 
@@ -43,7 +43,7 @@
 
 <br />
 
-| Reference | [hindsightai/&#8203;hindsight&nbsp;↗](https://github.com/hindsightai/hindsight) |
+| Reference | [hindsightai/&#8203;hindsight](https://github.com/hindsightai/hindsight) |
 | :--- | :--- |
 | [Issue&nbsp;#7477](https://github.com/hindsightai/hindsight/issues/7477) | Reproduced a case where **incremental refresh** skipped a memory when two PostgreSQL transactions committed out of order. The maintainers [merged a fix](https://github.com/hindsightai/hindsight/pull/7566). |
 | [Issue&nbsp;#7474](https://github.com/hindsightai/hindsight/issues/7474) | Traced incorrect topic grouping to **Chinese speaker labels** and shared a patch with regression tests. |
@@ -56,7 +56,7 @@
 
 <br />
 
-| Reference | [plastic-labs/&#8203;honcho&nbsp;↗](https://github.com/plastic-labs/honcho) |
+| Reference | [plastic-labs/&#8203;honcho](https://github.com/plastic-labs/honcho) |
 | :--- | :--- |
 | [Issue&nbsp;#1599](https://github.com/plastic-labs/honcho/issues/1599#issuecomment-7694522276) | Reproduced unstable results when **timestamps tied** at the query limit. Shared a [patch and regression test](https://github.com/oatnayuy/honcho/commit/428d1fdcb176b53084d51f8406a73a765ffc8548) that cover both queries and use the record ID to break ties. |
 
@@ -67,7 +67,7 @@
 
 <br />
 
-| Reference | [walidboulanouar/&#8203;freefall&nbsp;↗](https://github.com/walidboulanouar/freefall) |
+| Reference | [walidboulanouar/&#8203;freefall](https://github.com/walidboulanouar/freefall) |
 | :--- | :--- |
 | [PR&nbsp;#1606](https://github.com/walidboulanouar/freefall/pull/1606) | Reproduced **missing screen crops** on retry while [reviewing PR #1077](https://github.com/walidboulanouar/freefall/pull/1077#pullrequestreview-6370629115). Proposed reusing crops only for the same frame. |
 | [PR&nbsp;#998](https://github.com/walidboulanouar/freefall/pull/998) | Added a cancellation callback for **transcription requests** left running after a stop or disconnect. |
