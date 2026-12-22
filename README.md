@@ -65,12 +65,16 @@
 </details>
 
 <details>
-<summary><strong>Freefall</strong> &nbsp; <code>13 contributions</code></summary>
+<summary><strong>Freefall</strong> &nbsp; <code>17 contributions</code></summary>
 
 <br />
 
 | Reference | [walidboulanouar/&#8203;freefall](https://github.com/walidboulanouar/freefall) |
 | :--- | :--- |
+| [Review&nbsp;#1924](https://github.com/walidboulanouar/freefall/pull/1924#pullrequestreview-6423924351) | Live&#58; wait for cancelled tool tasks during close before returning |
+| [Review&nbsp;#1792](https://github.com/walidboulanouar/freefall/pull/1792#pullrequestreview-6423924615) | Live&#58; avoid double counting partial or replayed Gemini usage reports |
+| [Review&nbsp;#1786](https://github.com/walidboulanouar/freefall/pull/1786#pullrequestreview-6423924490) | Live&#58; keep duplex tool replies when the user speaks before dispatch or during a send |
+| [Comment on&nbsp;#988](https://github.com/walidboulanouar/freefall/pull/988#issuecomment-7880671675) | Support interruptible Doubao Seed voice turns in Live mode |
 | [PR&nbsp;#1606](https://github.com/walidboulanouar/freefall/pull/1606) | Reproduced **missing screen crops** on retry while [reviewing PR #1077](https://github.com/walidboulanouar/freefall/pull/1077#pullrequestreview-6370629115). Proposed reusing crops only for the same frame. |
 | [PR&nbsp;#998](https://github.com/walidboulanouar/freefall/pull/998) | Added a cancellation callback for **transcription requests** left running after a stop or disconnect. |
 | [PR&nbsp;#1032](https://github.com/walidboulanouar/freefall/pull/1032) | Scoped the macOS task display to the **active session** so stale tasks stay hidden after reconnection. |
