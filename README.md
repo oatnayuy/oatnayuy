@@ -65,12 +65,13 @@
 </details>
 
 <details>
-<summary><strong>Freefall</strong> &nbsp; <code>17 contributions</code></summary>
+<summary><strong>Freefall</strong> &nbsp; <code>18 contributions</code></summary>
 
 <br />
 
 | Reference | [walidboulanouar/&#8203;freefall](https://github.com/walidboulanouar/freefall) |
 | :--- | :--- |
+| [Comment on&nbsp;#2858](https://github.com/walidboulanouar/freefall/pull/2858#issuecomment-7981944095) | Resume Mac voice playback after the audio engine stops |
 | [Review&nbsp;#1924](https://github.com/walidboulanouar/freefall/pull/1924#pullrequestreview-6423924351) | Live&#58; wait for cancelled tool tasks during close before returning |
 | [Review&nbsp;#1792](https://github.com/walidboulanouar/freefall/pull/1792#pullrequestreview-6423924615) | Live&#58; avoid double counting partial or replayed Gemini usage reports |
 | [Review&nbsp;#1786](https://github.com/walidboulanouar/freefall/pull/1786#pullrequestreview-6423924490) | Live&#58; keep duplex tool replies when the user speaks before dispatch or during a send |
@@ -88,6 +89,17 @@
 | [Review&nbsp;#1589](https://github.com/walidboulanouar/freefall/pull/1589#pullrequestreview-6383693415) | Found that a change in audio chunk size could drop **quiet speech** and [retested the fix](https://github.com/walidboulanouar/freefall/pull/1589#issuecomment-7861853847) with 30 ms and 40 ms chunks. |
 | [Review&nbsp;#775](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4945297618) | Suggested **synthetic frames** for a cancellation test and [verified that all 15 tests ran without screen capture](https://github.com/walidboulanouar/freefall/pull/775#discussion_r4986466829). |
 | [Review&nbsp;#978](https://github.com/walidboulanouar/freefall/pull/978#pullrequestreview-6384755235) | Checked **38 examples** across three README translations and flagged hardware and microphone limitations. |
+
+</details>
+
+<details>
+<summary><strong>ReMe</strong> &nbsp; <code>1 contribution</code></summary>
+
+<br />
+
+| Reference | [agentscope-ai/&#8203;ReMe](https://github.com/agentscope-ai/ReMe) |
+| :--- | :--- |
+| [Comment on&nbsp;#767](https://github.com/agentscope-ai/ReMe/issues/767#issuecomment-7980196779) | ReMe5 Preview — Proactive Runtime and Roadmap |
 
 </details>
 
