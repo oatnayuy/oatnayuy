@@ -41,12 +41,13 @@
 <!-- contributions:start -->
 
 <details open>
-<summary><strong>Hindsight</strong> &nbsp; <code>3 issues</code></summary>
+<summary><strong>Hindsight</strong> &nbsp; <code>4 issues</code></summary>
 
 <br />
 
 | Reference | [hindsightai/&#8203;hindsight](https://github.com/hindsightai/hindsight) |
 | :--- | :--- |
+| [Issue&nbsp;#7894](https://github.com/hindsightai/hindsight/issues/7894) | Delta page refresh advances the watermark past in-scope observations after all searches return zero hits |
 | [Issue&nbsp;#7477](https://github.com/hindsightai/hindsight/issues/7477) | Reproduced a case where **incremental refresh** skipped a memory when two PostgreSQL transactions committed out of order. The maintainers [merged a fix](https://github.com/hindsightai/hindsight/pull/7566). |
 | [Issue&nbsp;#7474](https://github.com/hindsightai/hindsight/issues/7474) | Traced incorrect topic grouping to **Chinese speaker labels** and shared a patch with regression tests. |
 | [Issue&nbsp;#7478](https://github.com/hindsightai/hindsight/issues/7478) | Showed how one unrelated observation moved 118 existing memories between files and proposed grouping them by **event or goal**. |
@@ -65,12 +66,18 @@
 </details>
 
 <details>
-<summary><strong>Freefall</strong> &nbsp; <code>18 contributions</code></summary>
+<summary><strong>Freefall</strong> &nbsp; <code>24 contributions</code></summary>
 
 <br />
 
 | Reference | [walidboulanouar/&#8203;freefall](https://github.com/walidboulanouar/freefall) |
 | :--- | :--- |
+| [Issue&nbsp;#3387](https://github.com/walidboulanouar/freefall/issues/3387) | Local voice decider treats everyday English speech as commands and misses valid requests |
+| [Issue&nbsp;#3117](https://github.com/walidboulanouar/freefall/issues/3117) | macOS onboarding leaves the on-screen practice button disabled after Stop during startup |
+| [Issue&nbsp;#3116](https://github.com/walidboulanouar/freefall/issues/3116) | macOS Settings shows an empty Memory list after a user task is remembered |
+| [Issue&nbsp;#3111](https://github.com/walidboulanouar/freefall/issues/3111) | Local voice decider skips “打開行事曆” and treats “显示器太亮了” as a request |
+| [Issue&nbsp;#3082](https://github.com/walidboulanouar/freefall/issues/3082) | Stop or disconnect can leave early speech recognition running just after push-to-talk release |
+| [Issue&nbsp;#3081](https://github.com/walidboulanouar/freefall/issues/3081) | Push to talk queues 停停停 or やめてやめて as a new task instead of stopping the running task |
 | [Comment on&nbsp;#2858](https://github.com/walidboulanouar/freefall/pull/2858#issuecomment-7981944095) | Resume Mac voice playback after the audio engine stops |
 | [Review&nbsp;#1924](https://github.com/walidboulanouar/freefall/pull/1924#pullrequestreview-6423924351) | Live&#58; wait for cancelled tool tasks during close before returning |
 | [Review&nbsp;#1792](https://github.com/walidboulanouar/freefall/pull/1792#pullrequestreview-6423924615) | Live&#58; avoid double counting partial or replayed Gemini usage reports |
