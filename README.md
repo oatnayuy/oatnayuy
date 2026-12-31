@@ -66,12 +66,13 @@
 </details>
 
 <details>
-<summary><strong>Freefall</strong> &nbsp; <code>24 contributions</code></summary>
+<summary><strong>Freefall</strong> &nbsp; <code>25 contributions</code></summary>
 
 <br />
 
 | Reference | [walidboulanouar/&#8203;freefall](https://github.com/walidboulanouar/freefall) |
 | :--- | :--- |
+| [Comment on&nbsp;#226](https://github.com/walidboulanouar/freefall/pull/226#issuecomment-7880671936) | fix(audio)&#58; retain short frames that make up the speech onset |
 | [Issue&nbsp;#3387](https://github.com/walidboulanouar/freefall/issues/3387) | Local voice decider treats everyday English speech as commands and misses valid requests |
 | [Issue&nbsp;#3117](https://github.com/walidboulanouar/freefall/issues/3117) | macOS onboarding leaves the on-screen practice button disabled after Stop during startup |
 | [Issue&nbsp;#3116](https://github.com/walidboulanouar/freefall/issues/3116) | macOS Settings shows an empty Memory list after a user task is remembered |
